@@ -22,7 +22,8 @@
   --on-band: #fdfaf3;
   --accent: #9b2c2c;      /* muscle-car red, used sparingly */
   --on-accent: #ffffff;
-  --gold: #a87b2f;        /* chrome-gold trim */
+  --gold: #85611c;        /* chrome-gold trim (5:1 on ivory) */
+  --star-empty: #8f8a80;
   --green: #2f6b45;       /* pros */
   --link: #1d4e89;
   --focus: #c88a12;
@@ -60,6 +61,7 @@
   --accent: #e3867a;
   --on-accent: #1b1a17;
   --gold: #d2a95a;
+  --star-empty: #857f73;
   --green: #7fc097;
   --link: #a9c6ee;
   --shadow: 0 1px 2px rgba(0, 0, 0, .3), 0 4px 14px rgba(0, 0, 0, .25);
@@ -135,13 +137,13 @@ a:hover { text-decoration-thickness: 2px; }
 .section-alt { background: var(--surface-2); }
 .section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; margin-bottom: 1.4rem; border-bottom: 2px solid var(--text); padding-bottom: .5rem; }
 .section-head h2 { margin: 0; font-size: clamp(1.4rem, 2.5vw, 1.8rem); }
-.section-head a { font-weight: 600; text-decoration: none; }
+.section-head a { font-weight: 600; text-decoration: none; display: inline-flex; align-items: center; min-height: 44px; padding: 0 .3rem; }
 .section-head a:hover { text-decoration: underline; }
 .kicker {
-  display: inline-block; font: 700 .72rem/1 var(--font-body); letter-spacing: .12em; text-transform: uppercase;
+  display: inline-flex; align-items: center; min-height: 44px; padding-inline: .3rem; margin-inline: -.3rem; font: 700 .82rem/1 var(--font-body); letter-spacing: .1em; text-transform: uppercase;
   color: var(--accent); text-decoration: none;
 }
-.sponsored-tag { display: inline-block; font: 700 .7rem/1 var(--font-body); letter-spacing: .08em; text-transform: uppercase; color: var(--gold); border: 1px solid var(--gold); padding: .3em .5em; border-radius: 4px; }
+.sponsored-tag { display: inline-block; font: 700 .78rem/1 var(--font-body); letter-spacing: .08em; text-transform: uppercase; color: var(--gold); border: 1px solid var(--gold); padding: .3em .5em; border-radius: 4px; }
 
 /* ---------- Grids ---------- */
 .grid { display: grid; gap: clamp(1.1rem, 2.4vw, 1.8rem); }

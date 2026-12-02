@@ -352,12 +352,12 @@ const jsonLd = { '@context': 'https://schema.org', '@type': 'CollectionPage', na
   .zoom > svg { display: block; transform-origin: var(--zx, 50%) var(--zy, 50%); transition: transform .25s ease; }
   .zoom.on { cursor: zoom-out; touch-action: none; }
   .zoom.on > svg { transform: scale(var(--zs, 2.2)); }
-  .zoom-hint { position: absolute; right: .5rem; top: .5rem; z-index: 2; background: var(--surface); color: var(--text); border: 1px solid var(--border); border-radius: 99px; padding: .2rem .65rem; font-size: .78rem; font-weight: 600; pointer-events: none; box-shadow: var(--shadow); transition: opacity .2s; }
+  .zoom-hint { position: absolute; right: .5rem; top: .5rem; z-index: 2; background: var(--surface); color: var(--text); border: 1px solid var(--border); border-radius: 99px; padding: .25rem .7rem; font-size: .85rem; font-weight: 600; pointer-events: none; box-shadow: var(--shadow); transition: opacity .2s; }
   .zoom.on .zoom-hint { opacity: 0; }
   .h-touch { display: none; }
   @media (hover: none) { .h-mouse { display: none; } .h-touch { display: inline; } }
   .coll-art.zoom { border-radius: 0; }
-  .coll-art .zoom-hint { font-size: .72rem; }
+  .coll-art .zoom-hint { font-size: .8rem; }
 
   /* hero */
   .gg-hero { background: linear-gradient(180deg, var(--surface-2), var(--bg)); border-bottom: 1px solid var(--border); padding-bottom: 2.4rem; }
@@ -430,7 +430,7 @@ const jsonLd = { '@context': 'https://schema.org', '@type': 'CollectionPage', na
   .exp { --sp: 0; perspective: 1200px; height: clamp(300px, 48vw, 480px); display: grid; place-items: center; }
   .stack { position: relative; width: clamp(160px, 28vw, 240px); aspect-ratio: 1 / 1; transform-style: preserve-3d; transform: rotateX(58deg) rotateZ(-38deg); }
   .layer { position: absolute; inset: 0; display: grid; place-items: center; border: 1px solid var(--border); border-radius: 8px; background: var(--surface); box-shadow: var(--shadow); transition: transform .12s linear; }
-  .layer em { position: absolute; right: .5rem; bottom: .35rem; font-style: normal; font-size: .72rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+  .layer em { position: absolute; right: .5rem; bottom: .35rem; font-style: normal; font-size: .8rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
   .l0 { transform: translateZ(calc(var(--sp) * -84px)); background: var(--surface-2); }
   .l1 { transform: translateZ(calc(var(--sp) * -28px)); }
   .l2 { transform: translateZ(calc(var(--sp) * 28px)); }

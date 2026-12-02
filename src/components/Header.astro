@@ -76,15 +76,15 @@ const isActive = (href: string) => path === href || path.startsWith(href + '/');
 
 <style>
   .site-header { background: var(--surface); border-bottom: 1px solid var(--border); }
-  .topbar { background: var(--band); color: var(--on-band); font-size: .8rem; }
-  .topbar-inner { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 46px; }
+  .topbar { background: var(--band); color: var(--on-band); font-size: .85rem; }
+  .topbar-inner { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 54px; }
   .tagline { margin: 0; opacity: .92; }
   .reader-tools { display: flex; align-items: center; gap: .3rem; flex-wrap: wrap; }
   .tools-label { margin-right: .25rem; opacity: .85; }
   .tool {
-    min-width: 40px; min-height: 36px; padding: 0 .55rem; border-radius: 6px; cursor: pointer;
+    min-width: 44px; min-height: 44px; padding: 0 .6rem; border-radius: 6px; cursor: pointer;
     background: transparent; color: var(--on-band); border: 1px solid color-mix(in srgb, var(--on-band) 40%, transparent);
-    font: 700 .8rem/1 var(--font-body);
+    font: 700 .88rem/1 var(--font-body);
   }
   .tool:hover { background: color-mix(in srgb, var(--on-band) 15%, transparent); }
   :global(:root[data-theme="dark"]) .when-light, :global(:root:not([data-theme="dark"])) .when-dark { display: none; }
@@ -94,7 +94,7 @@ const isActive = (href: string) => path === href || path.startsWith(href + '/');
   .brand-text { display: flex; flex-direction: column; line-height: 1.1; }
   .brand-name { font: 700 clamp(1.35rem, 3vw, 1.9rem)/1.1 var(--font-head); letter-spacing: -.01em; }
   .brand-name em { color: var(--accent); font-style: italic; }
-  .brand-sub { font-size: .68rem; letter-spacing: .22em; text-transform: uppercase; color: var(--gold); font-weight: 700; margin-top: .3rem; }
+  .brand-sub { font-size: .78rem; letter-spacing: .22em; text-transform: uppercase; color: var(--gold); font-weight: 700; margin-top: .3rem; }
   .masthead-actions { display: flex; gap: .5rem; }
   .icon-btn {
     display: inline-flex; align-items: center; gap: .45rem; min-height: 48px; padding: 0 .9rem;
