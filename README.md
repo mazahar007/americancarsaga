@@ -95,7 +95,7 @@ Search Console আর Bing-এ নিজের সাইট যুক্ত ক�
 **ইউরোপের ভিজিটরদের জন্য:** এই এলাকার ভিজিটরদের জন্য কুকি ব্যবহারের অনুমতি নেওয়া আইনত জরুরি। AdSense চালু হলে AdSense → Privacy & messaging থেকে Google-এর নিজস্ব ফ্রি সম্মতি বার্তা (consent message) চালু করুন।
 
 ## Vercel-এ সাইট চালানো (americancarsaga.vercel.app)
-Vercel PHP চালাতে পারে না। তাই সেখানে অ্যাডমিন লগইন আর Contact ফর্মের কাজ করে রিপোর `api/auth.js` আর `api/contact.js` (Vercel functions)। কোন হোস্টে বিল্ড হচ্ছে, সাইট নিজেই বুঝে নেয়: Vercel-এ এই দুটো ফাইল ব্যবহার হয়, অন্য হোস্টিংয়ে PHP ফাইল। সাইটের ঠিকানা (`*.vercel.app`) আর অ্যাডমিন প্যানেলের সেটিংসও Vercel থেকে আপনা-আপনি নেওয়া হয়।
+Vercel PHP চালাতে পারে না। তাই সেখানে অ্যাডমিন লগইন আর Contact ফর্মের কাজ করে রিপোর `api/auth.js` আর `api/contact.js` (Vercel functions)। কোন হোস্টে বিল্ড হচ্ছে, সাইট নিজেই বুঝে নেয়: Vercel-এ এই দুটো ফাইল ব্যবহার হয়, অন্য হোস্টিংয়ে PHP ফাইল। সাইটের ঠিকানা (গুগলের জন্য canonical লিংক, sitemap, অ্যাডমিন প্যানেল) `src/config.ts`-এর `SITE.url` থেকে নেওয়া হয়, তাই সেখানে আপনার আসল ডোমেইন থাকা জরুরি। `*.vercel.app` ঠিকানাটা শুধু পরীক্ষার জন্য।
 
 > ⚠️ **খরচ:** Vercel-এর ফ্রি (Hobby) প্ল্যান শুধু ব্যক্তিগত, আয়-বিহীন সাইটের জন্য। AdSense বা এফিলিয়েট চালু করলে Pro প্ল্যান লাগার কথা। সাইন আপের আগে vercel.com/pricing আর তাদের শর্তগুলো দেখে নিন।
 
@@ -117,7 +117,7 @@ Vercel PHP চালাতে পারে না। তাই সেখান�
 
    যোগ করার পর **Deployments → সবচেয়ে নতুনটা → Redeploy** চাপুন।
 5. **Netlify বন্ধ করা:** Vercel-এ সব ঠিকমতো চললে Netlify-র সাইটটা মুছে দিন (Site configuration → Delete)। একই সাইটের দুটো কপি গুগলে থাকলে SEO-র ক্ষতি হয়।
-6. **নিজের ডোমেইন (পরে):** Vercel → Settings → Domains → ডোমেইন যোগ করুন। তারপর Environment Variables-এ `SITE_URL` = `https://www.আপনার-ডোমেইন.com` বসিয়ে Redeploy করুন, আর OAuth App-এর ঠিকানাগুলোও নতুন ডোমেইনে বদলে দিন।
+6. **নিজের ডোমেইন (পরে):** Vercel → Settings → Domains → ডোমেইন যোগ করুন (Cloudflare হলে `@` আর `www` দুটোর জন্যই CNAME, Vercel যে মান দেখায় সেটা, প্রক্সি বন্ধ)। তারপর `src/config.ts`-এর `SITE.url`-এ ডোমেইন লিখুন (এখন `https://www.americancarsaga.com`), আর OAuth App-এর ঠিকানাগুলো নতুন ডোমেইনে বদলে দিন। `SITE_URL` নামে Environment Variable দিয়েও ঠিকানা বদলানো যায়, কিন্তু আর দরকার হয় না।
 
 এরপর থেকে GitHub-এ যেকোনো পরিবর্তন হলে, `/admin` থেকে লেখা পাবলিশ করলেও, Vercel নিজে থেকেই এক–দুই মিনিটে সাইট আপডেট করে দেয়।
 

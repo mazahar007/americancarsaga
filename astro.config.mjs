@@ -6,7 +6,7 @@ import { fileURLToPath } from 'node:url';
 import { SITE_URL, HOST } from './src/config.ts';
 
 // Site address: set SITE_URL on your host, or edit SITE.url in src/config.ts.
-// On Vercel the *.vercel.app address is picked up automatically.
+// The real domain lives in SITE.url (src/config.ts), so canonical links never use *.vercel.app.
 export default defineConfig({
   site: SITE_URL,
   output: 'static',

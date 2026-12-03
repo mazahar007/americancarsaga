@@ -101,8 +101,9 @@ const env: Record<string, string | undefined> = (globalThis as any).process?.env
 
 export const HOST = env.VERCEL ? 'vercel' : 'php';
 
-/** Final site address: SITE_URL env var > Vercel production address > SITE.url above */
-export const SITE_URL = (env.SITE_URL || (env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${env.VERCEL_PROJECT_PRODUCTION_URL}` : SITE.url)).replace(/\/$/, '');
+/** Final site address: SITE_URL env var (optional override) > SITE.url above.
+ *  The real domain is set in SITE.url, so the *.vercel.app address is never used for canonical links. */
+export const SITE_URL = (env.SITE_URL || SITE.url).replace(/\/$/, '');
 
 export const ENDPOINTS = HOST === 'vercel'
   ? { auth: 'api/auth', contact: '/api/contact' }
